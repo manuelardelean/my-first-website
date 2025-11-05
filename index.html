@@ -1,0 +1,27 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My First Web Page</title>
+</head>
+<body>
+  <h1>Prima mea pagina interactiva</h1>
+  <p>Introduce te rog prenumele tau</p>
+  
+	
+	<input type="text" id="userInput" placeholder="Enter your text here">
+
+	<button onclick="showMessage()">Apasa-ma</button>
+
+  <p id="messageArea"></p>
+  
+<script>
+  function showMessage() {
+	  let inputText = document.getElementById("userInput").value;
+      let storedValue = inputText;	  
+	  
+      document.getElementById("messageArea").textContent = "Buna, " + inputText + "! 👋";
+	  }
+</script>
+
+</body>
+</html>
